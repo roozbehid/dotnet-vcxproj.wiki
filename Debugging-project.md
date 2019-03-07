@@ -6,3 +6,5 @@ In order to debug the project, this is what I do (In Windows)
   * Application Arguments : YourSolution.sln /p:Configuration=WasmRel /p:Platform=x86 /bl /t:specificproject
   * Working Directory
   * Environment variables: somethimes you might want to add VCTargetsPath : .
+
+If you need to set some enviroment variables, for example like emsdk_env.bat, you better call it before launching Visual Studio
